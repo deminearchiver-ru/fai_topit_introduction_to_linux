@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Практическая работа №2. Часть 3.
+# Оценка производительности CPU в FLOPS с использованием утилиты bc.
+
+if ! which bc >/dev/null 2>&1; then
+    echo "Ошибка: утилита 'bc' не установлена в системе." >&2
+    exit 1
+fi
+
+OPERATIONS="${1:-500}"
+if ! [[ "$OPERATIONS" =~ ^[0-9]+$ ]] || [ "$OPERATIONS" -lt 100 ]; then
+    echo "Ошибка: число операций должно быть целым числом не менее 100." >&2
+    exit 1
+fi
+
+FACTOR="3.1415926535"
+
+multiply_loop() {
+    local count="$1"
+    local val="$2"
+    local i
+    for i in $(seq 1 "$count"); do
+        echo "scale=10; $val * $val" | bc > /dev/null
+    done
+}
+
+start_time=$(date +%s%N)
+multiply_loop "$OPERATIONS" "$FACTOR"
+end_time=$(date +%s%N)
+
+sample_result=$(echo "scale=10; $FACTOR * $FACTOR" | bc)
+elapsed_ns=$((end_time - start_time))
+elapsed_sec=$(echo "scale=9; $elapsed_ns / 1000000000" | bc)
+flops=$(echo "scale=2; ($OPERATIONS * 1000000000) / $elapsed_ns" | bc)
+
+echo "=== Результаты оценки производительности CPU (FLOPS) ==="
+echo "Выполнено операций умножения: $OPERATIONS"
+echo "Операнды: $FACTOR * $FACTOR = $sample_result (точность: 10 знаков)"
+echo "Затраченное время: 0${elapsed_sec} с (${elapsed_ns} нс)"
+echo "Оценка производительности: $flops FLOPS"

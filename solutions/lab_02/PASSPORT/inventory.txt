@@ -1,0 +1,98 @@
+=================================================================
+         ПАСПОРТ И ИНВЕНТАРИЗАЦИЯ ОБОРУДОВАНИЯ СИСТЕМЫ           
+=================================================================
+
+=== 1. Информация о хосте ===
+Дата формирования отчёта: Sun Oct 18 02:31:39 PM MSK 2026
+Имя сетевого узла:        rogstrixg16
+
+=== 2. Информация о пользователе ===
+Текущий пользователь:     root
+Активные сессии в системе:
+deminearchiver pts/2        2026-10-18 14:31
+
+=== 3. Ядро и операционная система ===
+Название, версия ядра и разрядность: Linux 7.2.9-1-ogc x86_64 unknown unknown
+Версия операционной системы:         EndeavourOS
+
+=== 4. Центральный процессор (CPU) ===
+Модель процессора:         AMD Ryzen 9 8940HX with Radeon Graphics
+Частота процессора (МГц):  5386.0278
+Количество логических ядер: 32
+Размеры кэша процессора всех уровней:
+  L1d cache:                               512 KiB (16 instances)
+  L1i cache:                               512 KiB (16 instances)
+  L2 cache:                                16 MiB (16 instances)
+  L3 cache:                                64 MiB (2 instances)
+
+=== 5. Оперативная память (RAM) ===
+Объём физической памяти:   32031364 kB
+
+=== 6. Материнская плата и BIOS (SMBIOS/DMI) ===
+Модель материнской платы:  ASUSTeK COMPUTER INC. G614PP
+Версия BIOS:               G614PP.316
+Дата выпуска BIOS:         05/14/2026
+
+=== 7. Перечень устройств на шине PCI ===
+00:00.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Root Complex
+00:00.2 IOMMU: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge IOMMU
+00:01.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+00:01.1 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:01.2 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:01.6 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:01.7 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:02.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+00:02.1 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:02.2 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:03.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+00:04.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+00:08.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+00:08.1 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Internal GPP Bridge to Bus [C:A]
+00:08.3 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Internal GPP Bridge to Bus [C:A]
+00:14.0 SMBus: Advanced Micro Devices, Inc. [AMD] FCH SMBus Controller (rev 71)
+00:14.3 ISA bridge: Advanced Micro Devices, Inc. [AMD] FCH LPC Bridge (rev 51)
+00:18.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 0
+00:18.1 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 1
+00:18.2 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 2
+00:18.3 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 3
+00:18.4 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 4
+00:18.5 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 5
+00:18.6 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 6
+00:18.7 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 7
+01:00.0 VGA compatible controller: NVIDIA Corporation GB206M [GeForce RTX 5070 Max-Q / Mobile] (rev a1)
+01:00.1 Audio device: NVIDIA Corporation GB206 High Definition Audio Controller (rev a1)
+02:00.0 Non-Volatile memory controller: Samsung Electronics Co Ltd NVMe SSD 9100 PRO [PM9E1]
+03:00.0 Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller (rev 15)
+04:00.0 Network controller: MEDIATEK Corp. MT7922 802.11ax PCI Express Wireless Network Adapter
+05:00.0 PCI bridge: ASMedia Technology Inc. ASM4242 PCIe Switch Upstream Port (rev 01)
+06:00.0 PCI bridge: ASMedia Technology Inc. ASM4242 PCIe Switch Downstream Port (rev 01)
+06:01.0 PCI bridge: ASMedia Technology Inc. ASM4242 PCIe Switch Downstream Port (rev 01)
+06:02.0 PCI bridge: ASMedia Technology Inc. ASM4242 PCIe Switch Downstream Port (rev 01)
+06:03.0 PCI bridge: ASMedia Technology Inc. ASM4242 PCIe Switch Downstream Port (rev 01)
+67:00.0 USB controller: ASMedia Technology Inc. ASM4242 USB 3.2 xHCI Controller (rev 01)
+68:00.0 USB controller: ASMedia Technology Inc. ASM4242 USB 4 / Thunderbolt 3 Host Router (rev 01)
+69:00.0 Non-Volatile memory controller: Micron Technology Inc 2500 NVMe SSD (DRAM-less) (rev 01)
+6a:00.0 VGA compatible controller: Advanced Micro Devices, Inc. [AMD/ATI] Raphael [Radeon 610M] (rev d8)
+6a:00.2 Encryption controller: Advanced Micro Devices, Inc. [AMD] Family 19h PSP/CCP
+6a:00.3 USB controller: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 3.1 xHCI
+6a:00.4 USB controller: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 3.1 xHCI
+6a:00.5 Multimedia controller: Advanced Micro Devices, Inc. [AMD] Audio Coprocessor (rev 62)
+6a:00.6 Audio device: Advanced Micro Devices, Inc. [AMD] Ryzen HD Audio Controller
+6b:00.0 USB controller: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 2.0 xHCI
+
+=== 8. Информация о текущем каталоге и файлах ===
+Рабочая директория: /home/deminearchiver/src/github.com/deminearchiver-ru/itmo/09.03.03/linux/lab_2
+Содержимое директории:
+total 116
+drwxr-xr-x 3 deminearchiver deminearchiver  4096 Oct 18 14:31 .
+drwxr-xr-x 4 deminearchiver deminearchiver  4096 Oct 18 13:58 ..
+drwxr-xr-x 4 root           root            4096 Oct 18 14:31 PASSPORT
+-rw-r--r-- 1 deminearchiver deminearchiver 66968 Oct 18 14:30 REPORT.md
+-rwxr-xr-x 1 deminearchiver deminearchiver   610 Oct 18 14:04 script221
+-rwxr-xr-x 1 deminearchiver deminearchiver   805 Oct 18 14:05 script222
+-rwxr-xr-x 1 deminearchiver deminearchiver   548 Oct 18 14:06 script223
+-rwxr-xr-x 1 deminearchiver deminearchiver   919 Oct 18 14:07 script224
+-rwxr-xr-x 1 deminearchiver deminearchiver  1470 Oct 18 14:03 script225
+-rwxr-xr-x 1 deminearchiver deminearchiver   974 Oct 18 14:03 script226
+-rwxr-xr-x 1 deminearchiver deminearchiver  1509 Oct 18 14:03 script23
+-rwxr-xr-x 1 deminearchiver deminearchiver  7359 Oct 18 14:30 script_passport.sh

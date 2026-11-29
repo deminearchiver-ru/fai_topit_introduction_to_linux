@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Практическая работа №2. Часть 2, задача 3.
+# Считывание строк с клавиатуры до ввода "q" и вывод в виде одной строки.
+
+result=""
+
+while true; do
+    read -r -p "Введите строку (или 'q' для завершения): " line
+    if [ "$line" = "q" ]; then
+        break
+    fi
+    if [ -z "$result" ]; then
+        result="$line"
+    else
+        result="$result$line"
+    fi
+done
+
+echo "Итоговая строка: $result"
