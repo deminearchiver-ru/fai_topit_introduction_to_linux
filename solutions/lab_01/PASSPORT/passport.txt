@@ -1,0 +1,18 @@
+=== Информация о хосте ===
+Дата формирования отчёта: Thu Oct  8 11:25:00 AM MSK 2026
+Имя сетевого узла: rogstrixg16
+=== Информация о пользователе ===
+Текущий пользователь: deminearchiver
+Активные сессии в системе:
+deminearchiver tty3         2026-10-08 10:43
+deminearchiver tty4         2026-10-08 10:55
+deminearchiver tty5         2026-10-08 11:17
+=== Информация о текущем каталоге и файлах ===
+Рабочая директория: /home/deminearchiver/src/github.com/deminearchiver-ru/itmo/09.03.03/linux
+Содержимое директории:
+total 48
+drwxr-xr-x 3 deminearchiver deminearchiver  4096 Oct  1 10:36 .
+drwxr-xr-x 3 deminearchiver deminearchiver  4096 Oct  1 10:09 ..
+-rw-r--r-- 1 deminearchiver deminearchiver 29235 Oct  1 11:14 lab_1_final_certainly_surely_omg.md
+drwxr-xr-x 5 deminearchiver deminearchiver  4096 Oct  1 10:58 PASSPORT
+-rwx------ 1 deminearchiver deminearchiver  1339 Oct  1 10:58 script_passport.sh
