@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Практическая работа №3. Часть 5.
+# В бесконечном цикле раз в 2 секунды дописывает в ~/script32.log время, PID и PPID.
+set -euo pipefail
+
+LOG_FILE="${HOME}/script32.log"
+
+while true; do
+  current_ppid=$(sed -n 's/^PPid:[[:space:]]*//p' "/proc/$$/status")
+  printf '%s PID=%s PPID=%s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$$" "${current_ppid:-$PPID}" >> "$LOG_FILE"
+  sleep 2
+done

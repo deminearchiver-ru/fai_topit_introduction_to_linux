@@ -1,0 +1,148 @@
+=================================================================
+     ПАСПОРТ, ИНВЕНТАРИЗАЦИЯ И АУДИТ БЕЗОПАСНОСТИ СИСТЕМЫ (v3)   
+=================================================================
+Примечание: для сбора защищённых данных (/etc/shadow, chage -l,
+sshd -T, dmidecode) скрипт требует запуска под root или с sudo.
+Текущий режим запуска: root
+
+=== 1. Информация о хосте ===
+Дата формирования отчёта: Mon Nov 30 02:40:49 PM MSK 2026
+Имя сетевого узла:        vm
+
+=== 2. Информация о пользователе ===
+Текущий пользователь:     root
+Активные сессии в системе:
+1000     seat0        2026-11-30 14:40
+1000     tty2         2026-11-30 14:40
+
+=== 3. Ядро и операционная система ===
+Название, версия ядра и разрядность: Linux 7.0.0-42-generic x86_64 unknown unknown
+Версия операционной системы:         Ubuntu 26.04.1 LTS
+
+=== 4. Центральный процессор (CPU) ===
+Модель процессора:         AMD Ryzen 9 8940HX with Radeon Graphics
+Частота процессора (МГц):  2395.510
+Количество логических ядер: 16
+Размеры кэша процессора всех уровней:
+  L1d cache:                               512 KiB (8 instances)
+  L1i cache:                               512 KiB (8 instances)
+  L2 cache:                                4 MiB (8 instances)
+  L3 cache:                                16 MiB (1 instance)
+
+=== 5. Оперативная память (RAM) ===
+Объём физической памяти:   7591448 kB
+
+=== 6. Материнская плата и BIOS (SMBIOS/DMI) ===
+Модель материнской платы:  Нет данных 
+Версия BIOS:               unknown
+Дата выпуска BIOS:         02/02/2022
+
+=== 7. Перечень устройств на шине PCI ===
+00:00.0 Host bridge: Intel Corporation 82G33/G31/P35/P31 Express DRAM Controller
+00:01.0 Unclassified device [00ff]: Red Hat, Inc. Virtio memory balloon
+00:02.0 VGA compatible controller: Red Hat, Inc. Virtio 1.0 GPU (rev 01)
+00:03.0 Unclassified device [00ff]: Red Hat, Inc. Virtio RNG
+00:04.0 USB controller: Red Hat, Inc. QEMU XHCI Host Controller (rev 01)
+00:05.0 USB controller: Apple Inc. KeyLargo/Intrepid USB
+00:06.0 USB controller: Intel Corporation 82801DB/DBM (ICH4/ICH4-M) USB2 EHCI Controller (rev 10)
+00:07.0 Audio device: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) High Definition Audio Controller (rev 01)
+00:08.0 Ethernet controller: Red Hat, Inc. Virtio network device
+00:09.0 SCSI storage controller: Red Hat, Inc. Virtio block device
+00:0a.0 Unclassified device [0002]: Red Hat, Inc. Virtio filesystem
+00:1f.0 ISA bridge: Intel Corporation 82801IB (ICH9) LPC Interface Controller (rev 02)
+00:1f.2 SATA controller: Intel Corporation 82801IR/IO/IH (ICH9R/DO/DH) 6 port SATA Controller [AHCI mode] (rev 02)
+00:1f.3 SMBus: Intel Corporation 82801I (ICH9 Family) SMBus Controller (rev 02)
+
+=== 8. Информация о текущем каталоге и файлах ===
+Рабочая директория: /home/svv-1
+Содержимое директории:
+total 84
+drwxr-x--- 8 svv-1 svv-1  4096 Nov 30 14:40 .
+drwxr-xr-x 9 root  root   4096 Nov 30 14:29 ..
+-rw------- 1 svv-1 svv-1  2739 Nov 30 14:40 .bash_history
+-rw-r--r-- 1 svv-1 svv-1   220 Nov 30 14:25 .bash_logout
+-rw-r--r-- 1 svv-1 svv-1  3771 Nov 30 14:25 .bashrc
+drwxr-x--- 4 svv-1 svv-1  4096 Nov 30 14:28 .cache
+drwx------ 3 svv-1 svv-1  4096 Nov 30 14:38 .config
+drwx------ 3 svv-1 svv-1  4096 Nov 30 14:28 .local
+-rw-r--r-- 1 svv-1 svv-1   807 Nov 30 14:25 .profile
+drwx------ 2 svv-1 svv-1  4096 Nov 30 14:32 .ssh
+drwxrwxr-x 4 svv-1 svv-1  4096 Nov 30 14:40 PASSPORT
+-rw-r--r-- 1 svv-1 svv-1    32 Nov 30 14:28 from_host.txt
+-rw------- 1 svv-1 svv-1     0 Nov 30 14:39 nohup.out
+-rwxr-xr-x 1 svv-1 svv-1  1448 Nov 30 14:29 script31
+-rwxr-xr-x 1 svv-1 svv-1   468 Nov 30 14:38 script32
+-rw-rw-r-- 1 svv-1 svv-1   234 Nov 30 14:40 script32.log
+-rwxr-xr-x 1 svv-1 svv-1 16917 Nov 30 14:40 script_passport_v3.sh
+drwx------ 4 svv-1 svv-1  4096 Nov 30 14:28 snap
+
+=== 9. Пользователи ===
+Пользователь: root (UID: 0)
+  Группы:                 root
+  Последний вход:         Mon Nov 30 14:40:48 +0300 2026
+  Последняя смена пароля: Nov 30, 2026
+Пользователь: vm (UID: 1000)
+  Группы:                 vm adm cdrom sudo dip plugdev users lpadmin lxd
+  Последний вход:         Mon Nov 30 14:40:48 +0300 2026
+  Последняя смена пароля: Oct 09, 2026
+Пользователь: svv-1 (UID: 1001)
+  Группы:                 svv-1 sudo users
+  Последний вход:         Mon Nov 30 14:40:47 +0300 2026
+  Последняя смена пароля: Nov 30, 2026
+Пользователь: u1 (UID: 1002)
+  Группы:                 u1 project
+  Последний вход:         нет данных
+  Последняя смена пароля: Nov 30, 2026
+Пользователь: u2 (UID: 1003)
+  Группы:                 u2 project
+  Последний вход:         нет данных
+  Последняя смена пароля: Nov 30, 2026
+Пользователь: u3 (UID: 1004)
+  Группы:                 u3 project
+  Последний вход:         Mon Nov 30 14:40:47 +0300 2026
+  Последняя смена пароля: Nov 30, 2026
+Пользователь: u4 (UID: 1005)
+  Группы:                 u4 sec2read
+  Последний вход:         нет данных
+  Последняя смена пароля: Nov 30, 2026
+Пользователь: u5 (UID: 1006)
+  Группы:                 u5 sec2read
+  Последний вход:         нет данных
+  Последняя смена пароля: Nov 30, 2026
+
+=== 10. Параметры sshd ===
+permitrootlogin          = no                 [явно задан (/etc/ssh/sshd_config:54:PermitRootLogin no)]
+port                     = 22                 [по умолчанию]
+logingracetime           = 30                 [явно задан (/etc/ssh/sshd_config:53:LoginGraceTime 30)]
+maxauthtries             = 2                  [явно задан (/etc/ssh/sshd_config:56:MaxAuthTries 2)]
+passwordauthentication   = no                 [явно задан (/etc/ssh/sshd_config:78:PasswordAuthentication no)]
+pubkeyauthentication     = yes                [явно задан (/etc/ssh/sshd_config:59:PubkeyAuthentication yes)]
+
+=== 11. Топ-5 процессов по потреблению памяти ===
+    PID    PPID USER     %MEM CMD
+   2089    1762 vm        3.3 /usr/bin/gnome-shell --mode=ubuntu
+   3244    2089 vm        1.2 gjs -m /usr/share/gnome-shell/extensions/ubuntu-appindicators@ubuntu.com/tools/busAnalyzer.js
+   3053    2089 vm        1.0 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+   2372    1762 vm        0.9 /usr/libexec/evolution-data-server/evolution-alarm-notify
+   2936    1762 vm        0.7 /usr/bin/nautilus --gapplication-service
+
+=== 12. Подозрительные учётные записи ===
+Пользователи с пустым паролем в /etc/shadow:
+  Не обнаружено
+Пользователи с UID 0 (кроме root):
+  Не обнаружено
+
+=== 13. Файлы с suid в /usr/bin и /usr/sbin ===
+-rwsr-xr-x 1 root root  72840 Feb  2  2026 /usr/bin/chfn
+-rwsr-xr-x 1 root root  48936 Feb  2  2026 /usr/bin/chsh
+-rwsr-xr-x 1 root root  39376 Mar 21  2026 /usr/bin/fusermount3
+-rwsr-xr-x 1 root root  76328 Feb  2  2026 /usr/bin/gpasswd
+-rwsr-xr-x 1 root root  51664 Aug 19 17:23 /usr/bin/mount
+-rwsr-xr-x 1 root root 167000 Jul 11 18:55 /usr/bin/ntfs-3g
+-rwsr-xr-x 1 root root  93640 Feb  2  2026 /usr/bin/passwd
+-rwsr-xr-x 1 root root  31024 Sep 11 20:30 /usr/bin/pkexec
+-rwsr-xr-x 1 root root  55760 Aug 19 17:23 /usr/bin/su
+-rwsr-xr-x 1 root root 282080 Oct  6 16:13 /usr/bin/sudo.ws
+-rwsr-xr-x 1 root root  39376 Aug 19 17:23 /usr/bin/umount
+-rwsr-xr-- 1 root dip  441040 Jan  6  2026 /usr/sbin/pppd
+

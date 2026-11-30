@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# Практическая работа №3. Часть 2.
+# Создание пользователей uN с паролями DerParolN.
+set -euo pipefail
+
+if [ "$#" -ne 2 ]; then
+  echo "Ошибка: необходимо передать ровно 2 параметра: <количество> <начальный_номер>." >&2
+  echo "Использование: $0 <количество> <начальный_номер>" >&2
+  exit 1
+fi
+
+count="$1"
+start="$2"
+
+if ! [[ "$count" =~ ^[1-9][0-9]*$ ]] || ! [[ "$start" =~ ^[0-9]+$ ]]; then
+  echo "Ошибка: параметры должны быть целыми числами (количество >= 1, начальный номер >= 0)." >&2
+  exit 1
+fi
+
+if [ "${EUID:-$(id -u)}" -ne 0 ]; then
+  echo "Ошибка: для создания пользователей требуются права root." >&2
+  exit 1
+fi
+
+for ((i = 0; i < count; i++)); do
+  num=$((start + i))
+  username="u${num}"
+  password="DerParol${num}"
+
+  set +e
+  id "$username" >/dev/null 2>&1
+  user_exists=$?
+  set -e
+
+  if [ "$user_exists" -eq 0 ]; then
+    echo "Предупреждение: пользователь '$username' уже существует, пропуск." >&2
+    continue
+  fi
+
+  useradd -m -s /bin/bash "$username"
+  printf '%s:%s\n' "$username" "$password" | chpasswd
+  echo "Создан пользователь '$username' (UID: $(id -u "$username"))."
+done
