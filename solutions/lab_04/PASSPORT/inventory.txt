@@ -1,0 +1,246 @@
+=================================================================
+     ПАСПОРТ, ИНВЕНТАРИЗАЦИЯ И АУДИТ СИСТЕМЫ (v4)
+=================================================================
+Примечание: для сбора защищённых данных (/etc/shadow, chage -l,
+sshd -T, dmidecode, blockdev, blkid, pvs/vgs/lvs) скрипт требует
+запуска под root или с sudo.
+Текущий режим запуска: sudo (пользователь: deminearchiver)
+
+=== 1. Информация о хосте ===
+Дата формирования отчёта: Thu Dec  3 04:51:07 PM MSK 2026
+Имя сетевого узла:        rogstrixg16
+
+=== 2. Информация о пользователе ===
+Текущий пользователь:     deminearchiver
+Активные сессии в системе:
+
+
+=== 3. Ядро и операционная система ===
+Название, версия ядра и разрядность: Linux 7.3.6-1-ogc x86_64 unknown unknown
+Версия операционной системы:         EndeavourOS
+
+=== 4. Центральный процессор (CPU) ===
+Модель процессора:         AMD Ryzen 9 8940HX with Radeon Graphics
+Частота процессора (МГц):  5386.0278
+Количество логических ядер: 32
+Размеры кэша процессора всех уровней:
+  L1d cache:                               512 KiB (16 instances)
+  L1i cache:                               512 KiB (16 instances)
+  L2 cache:                                16 MiB (16 instances)
+  L3 cache:                                64 MiB (2 instances)
+
+=== 5. Оперативная память (RAM) ===
+Объём физической памяти:   32030612 kB
+
+=== 6. Материнская плата и BIOS (SMBIOS/DMI) ===
+Модель материнской платы:  ASUSTeK COMPUTER INC. G614PP
+Версия BIOS:               G614PP.316
+Дата выпуска BIOS:         05/14/2026
+
+=== 7. Перечень устройств на шине PCI ===
+00:00.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Root Complex
+00:00.2 IOMMU: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge IOMMU
+00:01.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+00:01.1 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:01.2 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:01.6 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:01.7 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:02.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+00:02.1 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:02.2 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge GPP Bridge
+00:03.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+00:04.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+00:08.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+00:08.1 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Internal GPP Bridge to Bus [C:A]
+00:08.3 PCI bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Internal GPP Bridge to Bus [C:A]
+00:14.0 SMBus: Advanced Micro Devices, Inc. [AMD] FCH SMBus Controller (rev 71)
+00:14.3 ISA bridge: Advanced Micro Devices, Inc. [AMD] FCH LPC Bridge (rev 51)
+00:18.0 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 0
+00:18.1 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 1
+00:18.2 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 2
+00:18.3 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 3
+00:18.4 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 4
+00:18.5 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 5
+00:18.6 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 6
+00:18.7 Host bridge: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 7
+01:00.0 VGA compatible controller: NVIDIA Corporation GB206M [GeForce RTX 5070 Max-Q / Mobile] (rev a1)
+01:00.1 Audio device: NVIDIA Corporation GB206 High Definition Audio Controller (rev a1)
+02:00.0 Non-Volatile memory controller: Samsung Electronics Co Ltd NVMe SSD 9100 PRO [PM9E1]
+03:00.0 Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller (rev 15)
+04:00.0 Network controller: MEDIATEK Corp. MT7922 802.11ax PCI Express Wireless Network Adapter
+05:00.0 PCI bridge: ASMedia Technology Inc. ASM4242 PCIe Switch Upstream Port (rev 01)
+06:00.0 PCI bridge: ASMedia Technology Inc. ASM4242 PCIe Switch Downstream Port (rev 01)
+06:01.0 PCI bridge: ASMedia Technology Inc. ASM4242 PCIe Switch Downstream Port (rev 01)
+06:02.0 PCI bridge: ASMedia Technology Inc. ASM4242 PCIe Switch Downstream Port (rev 01)
+06:03.0 PCI bridge: ASMedia Technology Inc. ASM4242 PCIe Switch Downstream Port (rev 01)
+67:00.0 USB controller: ASMedia Technology Inc. ASM4242 USB 3.2 xHCI Controller (rev 01)
+68:00.0 USB controller: ASMedia Technology Inc. ASM4242 USB 4 / Thunderbolt 3 Host Router (rev 01)
+69:00.0 Non-Volatile memory controller: Micron Technology Inc 2500 NVMe SSD (DRAM-less) (rev 01)
+6a:00.0 VGA compatible controller: Advanced Micro Devices, Inc. [AMD/ATI] Raphael [Radeon 610M] (rev d8)
+6a:00.2 Encryption controller: Advanced Micro Devices, Inc. [AMD] Family 19h PSP/CCP
+6a:00.3 USB controller: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 3.1 xHCI
+6a:00.4 USB controller: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 3.1 xHCI
+6a:00.5 Multimedia controller: Advanced Micro Devices, Inc. [AMD] Audio Coprocessor (rev 62)
+6a:00.6 Audio device: Advanced Micro Devices, Inc. [AMD] Ryzen HD Audio Controller
+6b:00.0 USB controller: Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 2.0 xHCI
+
+=== 8. Информация о текущем каталоге и файлах ===
+Рабочая директория: /home/deminearchiver/src/github.com/deminearchiver-ru/fai_topit_introduction_to_linux/solutions/lab_04
+Содержимое директории:
+total 84
+drwxr-xr-x 3 deminearchiver deminearchiver  4096 Dec  3 16:47 .
+drwxr-xr-x 7 deminearchiver deminearchiver  4096 Nov 29 16:57 ..
+drwxr-xr-x 4 deminearchiver deminearchiver  4096 Dec  3 16:51 PASSPORT
+-rw-r--r-- 1 deminearchiver deminearchiver 37547 Dec  3 16:45 REPORT.md
+-rwxr-xr-x 1 deminearchiver deminearchiver 29232 Dec  3 16:50 script_passport_v4.sh
+
+=== 9. Пользователи ===
+Пользователь: root (UID: 0)
+  Группы:                 root
+  Последний вход:         Wed Oct 28 11:29:22 +0300 2026
+  Последняя смена пароля: Aug 07, 2026
+Пользователь: deminearchiver (UID: 1000)
+  Группы:                 deminearchiver sys wheel input kvm render video rfkill i2c docker
+  Последний вход:         Thu Dec  3 16:21:44 +0300 2026
+  Последняя смена пароля: Aug 07, 2026
+
+=== 10. Параметры sshd ===
+permitrootlogin          = prohibit-password  [по умолчанию]
+port                     = 22                 [по умолчанию]
+logingracetime           = 120                [по умолчанию]
+maxauthtries             = 6                  [по умолчанию]
+passwordauthentication   = yes                [по умолчанию]
+pubkeyauthentication     = yes                [по умолчанию]
+
+=== 11. Топ-5 процессов по потреблению памяти ===
+    PID    PPID USER     %MEM CMD
+   3356       1 deminea+  3.0 Telegram -autostart
+   2912    2573 deminea+  2.9 qs -c ii
+   6044    5805 deminea+  1.8 /usr/share/code/code --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --dns-result-order=ipv4first --experimental-network-inspection --inspect-port=0 --crashpad-handler-pid=5831 --enable-crash-reporter=58be26c8-98ac-4914-87ac-090a6630274f,no_channel --user-data-dir=/home/deminearchiver/.config/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,13905669137639198213,6973633153058476500,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,GlobalShortcutsPortal,GlobalShortcutsPortalPreferredTrigger,PdfUseShowSaveFilePicker,TouchpadOverscrollHistoryNavigation,UpdateCompositorMemoryPolicyOnScreenChange --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=7,i,14631417532567101285,18018357908799235816,4 --trace-process-track-uuid=3190708991934122588
+   5962    5815 deminea+  1.7 /usr/share/code/code --type=renderer --crashpad-handler-pid=5831 --enable-crash-reporter=58be26c8-98ac-4914-87ac-090a6630274f,no_channel --user-data-dir=/home/deminearchiver/.config/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --app-path=/usr/share/code/resources/app --enable-sandbox --enable-blink-features=HighlightAPI --max-active-webgl-contexts=32 --ozone-platform=wayland --disable-blink-features=FontMatchingCTMigration, --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=4 --time-ticks-at-unix-epoch=-1796304075554335 --launch-time-ticks=61923514 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,13905669137639198213,6973633153058476500,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,GlobalShortcutsPortal,GlobalShortcutsPortalPreferredTrigger,PdfUseShowSaveFilePicker,TouchpadOverscrollHistoryNavigation,UpdateCompositorMemoryPolicyOnScreenChange --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=7,i,14631417532567101285,18018357908799235816,4 --trace-process-track-uuid=3190708990060038890 --vscode-window-config=vscode:899b424b-cdf5-4df4-be0a-1e735afa502d
+   7708    6044 deminea+  1.4 /usr/share/code/code /home/deminearchiver/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/server.bundle.js --cancellationReceive=file:282ed7dfb77a48e63e1607fa7a2d6c31ac79d693fb --node-ipc --clientProcessId=6044
+
+=== 12. Подозрительные учётные записи ===
+Пользователи с пустым паролем в /etc/shadow:
+  Не обнаружено
+Пользователи с UID 0 (кроме root):
+  Не обнаружено
+
+=== 13. Файлы с suid в /usr/bin и /usr/sbin ===
+-rwsr-xr-x 1 root root 369832 Jul 20  2024 /usr/bin/cdda2wav
+-rwsr-xr-x 1 root root 524648 Jul 20  2024 /usr/bin/cdrecord
+-rwsr-xr-x 1 root root  60120 Nov 28 23:44 /usr/bin/chage
+-rwsr-xr-x 1 root root  26784 Sep 21 14:54 /usr/bin/chfn
+-rwsr-xr-x 1 root root  22688 Sep 21 14:54 /usr/bin/chsh
+-rwsr-xr-x 1 root root  34992 Aug 18 21:28 /usr/bin/fusermount
+-rwsr-xr-x 1 root root  34992 Sep  9 13:29 /usr/bin/fusermount3
+-rwsr-xr-x 1 root root  35000 Oct 26 13:28 /usr/bin/fusermount-glusterfs
+-rwsr-xr-x 1 root root  71864 Nov 28 23:44 /usr/bin/gpasswd
+-rwsr-xr-x 1 root root  47184 Oct 24 17:10 /usr/bin/ksu
+-rwsr-xr-x 1 root root  43168 Sep 21 14:54 /usr/bin/mount
+-rwsr-sr-x 1 root root  56232 Oct 16 09:59 /usr/bin/mount.cifs
+-rws--x--x 1 root root 100864 Nov 18 23:27 /usr/bin/mount.nfs
+-rwsr-xr-x 1 root root  18600 Sep 21 14:54 /usr/bin/newgrp
+-rwsr-xr-x 1 root root  47152 Nov 19 15:36 /usr/bin/nvidia-modprobe
+-rwsr-xr-x 1 root root  80792 Nov 28 23:44 /usr/bin/passwd
+-rwsr-xr-x 1 root root  26792 Oct 16 01:16 /usr/bin/pkexec
+-rwsr-xr-x 1 root root 324168 Jul 20  2024 /usr/bin/readcd
+-rwsr-xr-x 1 root root 126448 Jul 20  2024 /usr/bin/rscsi
+-rwsr-xr-x 1 root root  55456 Sep 21 14:54 /usr/bin/su
+-rwsr-xr-x 1 root root 261304 Oct 24 17:00 /usr/bin/sudo
+-rwsr-xr-x 1 root root  34984 Sep 21 14:54 /usr/bin/umount
+-rwsr-sr-x 1 root root  30808 Sep 27 09:23 /usr/bin/unix_chkpwd
+
+=== 14. Диски ===
+Диск    | Объём  | Сектор(Б) | Секторов   | Модель
+sda     | 111.8G | 512       | 234441648  | AMD R5SL120G
+nvme1n1 | 931.5G | 512       | 1953525168 | Samsung SSD 9100 PRO 1TB
+nvme0n1 | 953.9G | 512       | 2000409264 | MTFDKBA1T0QGN-1BN1AABGA
+
+=== 15. Разделы ===
+Раздел     | Диск    | Размер | Таблица | PARTUUID
+sda1       | sda     | 111.8G | dos     | db986370-01
+nvme1n1p1  | nvme1n1 | 200M   | gpt     | 65cdc150-f662-41d4-9dda-4af2a9cf4c32
+nvme1n1p2  | nvme1n1 | 16M    | gpt     | 5ca52ede-7f93-42a9-bca6-d61dc51a8d4f
+nvme1n1p3  | nvme1n1 | 256G   | gpt     | 4b95d0d7-2af0-4c4c-b074-5d0522e5b924
+nvme1n1p4  | nvme1n1 | 857M   | gpt     | c0d29b31-70da-40ff-9757-b709b03a286e
+nvme1n1p5  | nvme1n1 | 2G     | gpt     | f4475f43-9956-496f-b4cc-73476e5f8969
+nvme1n1p6  | nvme1n1 | 16G    | gpt     | 9420d6b9-e99b-4712-a45a-84b02785bf74
+nvme1n1p7  | nvme1n1 | 656.5G | gpt     | 4264613b-39cf-42a1-917d-c23712ebddf7
+nvme0n1p1  | nvme0n1 | 270G   | gpt     | 7d35ba4a-5ba9-4e7c-86e0-23fbec643b7f
+nvme0n1p2  | nvme0n1 | 512G   | gpt     | 1e6dd0a8-7510-440c-968d-394bc909897f
+nvme0n1p3  | nvme0n1 | 2G     | gpt     | 5792c32f-8601-4fc9-875c-abdff40ec8c4
+nvme0n1p4  | nvme0n1 | 2G     | gpt     | 222ce360-45c2-4b3a-982d-925d0ce8e872
+nvme0n1p5  | nvme0n1 | 2G     | gpt     | d925fe0f-1b3c-4ca7-bdd0-9709a23577b9
+nvme0n1p6  | nvme0n1 | 2G     | gpt     | 7d48d11f-432e-4aa5-86a7-59060c1930ed
+nvme0n1p7  | nvme0n1 | 2G     | gpt     | ef49407a-283b-45f0-b5e7-77bd41ad61f7
+nvme0n1p8  | nvme0n1 | 2G     | gpt     | 1c29f498-031a-4a1f-b382-8308b5224599
+nvme0n1p10 | nvme0n1 | 2G     | gpt     | 887b9b82-fb0d-4fa2-9b9d-f03b60815f53
+nvme0n1p11 | nvme0n1 | 2G     | gpt     | 4b5f40c2-987b-402c-b814-85fee4b10289
+
+=== 16. Файловые системы ===
+Устройство                 | Тип ФС      | UUID                                   | Метка        | Размер | Занято | Исп.%
+/dev/sda1                  | ntfs        | 8AE02131E02124C3                       | Victor (SSD) | 111.8G | —      | —
+/dev/nvme1n1p1             | vfat        | 9EE1-99F6                              | —            | 200M   | —      | —
+/dev/nvme1n1p2             | —           | —                                      | —            | 16M    | —      | —
+/dev/nvme1n1p3             | ntfs        | 108AE22E8AE20FD0                       | —            | 256G   | —      | —
+/dev/nvme1n1p4             | ntfs        | 0E7E57AD7E578C79                       | —            | 857M   | —      | —
+/dev/nvme1n1p5             | vfat        | 7EB9-FB27                              | —            | 2.0G   | 1.0G   | 51%
+/dev/nvme1n1p6             | swap        | 39264bf5-934d-4391-a88e-a97449919b7f   | —            | 16G    | —      | —
+/dev/nvme1n1p7             | ext4        | 9901aad2-94dd-46f6-9324-3ef48cd8fbac   | —            | 646G   | 491G   | 81%
+/dev/nvme0n1p1             | ntfs        | D6101F4A101F30CB                       | Work         | 270G   | 261G   | 97%
+/dev/nvme0n1p2             | ntfs        | 344C5E674C5E23C0                       | Media        | 512G   | 435G   | 85%
+/dev/nvme0n1p3             | ext4        | 20374719-fb1b-42d5-864c-50b059e5963a   | —            | 2G     | —      | —
+/dev/nvme0n1p4             | LVM2_member | YQLHCY-oYjs-Hs65-kOMz-si2t-Vz6B-S4pB6F | —            | 2G     | —      | —
+/dev/mapper/gr01-lv_linear | ext4        | 0c1ebb7e-0070-4062-b6be-ce3bb225655f   | —            | 3.9G   | 800K   | 1%
+/dev/nvme0n1p5             | LVM2_member | tQNXZb-v20V-fo3S-wH25-F6h0-TESt-Zl6m8l | —            | 2G     | —      | —
+/dev/nvme0n1p6             | LVM2_member | Z1DHe5-VCsW-YHx3-Z6Mr-lpTM-x7ac-6SU2HS | —            | 2G     | —      | —
+/dev/mapper/gr02-lv_stripe | ext4        | a34b57b7-5345-431f-b90a-697f42bbcaba   | —            | 3.9G   | 1.1M   | 1%
+/dev/nvme0n1p7             | LVM2_member | IitHB7-Xbie-fc1B-FUzz-5qDO-o8gq-ZgjoTF | —            | 2G     | —      | —
+/dev/nvme0n1p8             | LVM2_member | g5HXDS-zrzR-f9YH-TxFl-kYWt-NC05-JRV5ON | —            | 2G     | —      | —
+/dev/mapper/gr03-lv_mirror | ext4        | f0952272-8cd5-4eed-bcad-1d9445c6aa89   | —            | 974M   | 284K   | 1%
+/dev/nvme0n1p10            | LVM2_member | HGeqFn-OGzZ-SexJ-qqX7-HS0T-hLRd-AXdLkT | —            | 2G     | —      | —
+/dev/nvme0n1p11            | LVM2_member | Majx10-ZGWI-gciZ-L6rb-tBXe-sru2-gET8WV | —            | 2G     | —      | —
+
+=== 17. Точки монтирования ===
+Источник                   | Точка монтирования | Тип ФС | Опции
+/dev/nvme1n1p7             | /                  | ext4   | rw,noatime
+/dev/nvme1n1p5             | /efi               | vfat   | rw,relatime,fmask=0137,dmask=0027,codepage=437,iocharset=ascii,shortname=mixed,utf8,errors=remount-ro
+/dev/mapper/gr01-lv_linear | /mnt/vol1          | ext4   | rw,relatime
+/dev/mapper/gr02-lv_stripe | /mnt/vol2          | ext4   | rw,relatime,stripe=16
+/dev/nvme0n1p1             | /mnt/d             | ntfs3  | rw,relatime,uid=1000,gid=1000,dmask=0022,fmask=0133,windows_names,acl,iocharset=utf8,prealloc,ads
+/dev/nvme0n1p2             | /mnt/f             | ntfs3  | rw,relatime,uid=1000,gid=1000,dmask=0022,fmask=0133,windows_names,acl,iocharset=utf8,prealloc,ads
+/dev/mapper/gr03-lv_mirror | /mnt/vol3          | ext4   | rw,relatime
+
+Сверка с /etc/fstab:
+  Все записи /etc/fstab смонтированы (несмонтированных записей не обнаружено).
+
+=== 18. LVM ===
+Физические тома (PV):
+  PV              | VG   | Формат | Атрибуты | Размер | Свободно
+  /dev/nvme0n1p10 | gr01 | lvm2   | a--      | <2.00g | <1.99g
+  /dev/nvme0n1p11 | gr03 | lvm2   | a--      | <2.00g | 1016.00m
+  /dev/nvme0n1p4  | gr01 | lvm2   | a--      | <2.00g | 0
+  /dev/nvme0n1p5  | gr01 | lvm2   | a--      | <2.00g | 0
+  /dev/nvme0n1p6  | gr02 | lvm2   | a--      | <2.00g | 0
+  /dev/nvme0n1p7  | gr02 | lvm2   | a--      | <2.00g | 0
+  /dev/nvme0n1p8  | gr03 | lvm2   | a--      | <2.00g | 1016.00m
+
+Группы томов (VG):
+  VG   | #PV | #LV | Атрибуты | Размер | Свободно
+  gr01 | 3   | 1   | wz--n--  | <5.99g | <1.99g
+  gr02 | 2   | 1   | wz--n--  | 3.99g  | 0
+  gr03 | 2   | 1   | wz--n--  | 3.99g  | 1.98g
+
+Логические тома (LV — тип отображения и устройства, lvs -a):
+  LV                   | VG   | Размер | Тип отображения | Атрибуты   | Синхр.% | Устройства
+  lv_linear            | gr01 | 4.00g  | linear          | -wi-ao---- | —       | /dev/nvme0n1p4(0)
+  lv_linear            | gr01 | 4.00g  | linear          | -wi-ao---- | —       | /dev/nvme0n1p5(0)
+  lv_linear            | gr01 | 4.00g  | linear          | -wi-ao---- | —       | /dev/nvme0n1p10(0)
+  lv_stripe            | gr02 | 3.99g  | striped         | -wi-ao---- | —       | /dev/nvme0n1p6(0),/dev/nvme0n1p7(0)
+  lv_mirror            | gr03 | 1.00g  | raid,raid1      | rwi-aor--- | 100.00  | lv_mirror_rimage_0(0),lv_mirror_rimage_1(0)
+  [lv_mirror_rimage_0] | gr03 | 1.00g  | linear          | iwi-aor--- | —       | /dev/nvme0n1p8(1)
+  [lv_mirror_rimage_1] | gr03 | 1.00g  | linear          | iwi-aor--- | —       | /dev/nvme0n1p11(1)
+  [lv_mirror_rmeta_0]  | gr03 | 4.00m  | linear          | ewi-aor--- | —       | /dev/nvme0n1p8(0)
+  [lv_mirror_rmeta_1]  | gr03 | 4.00m  | linear          | ewi-aor--- | —       | /dev/nvme0n1p11(0)
+
